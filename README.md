@@ -1,5 +1,4 @@
 # Sistem Pengelolaan Pemesanan Kantin Kampus
-
 Tugas Besar Struktur Data - Multi Linked List (Telkom University).
 
 Program konsol C++ yang mengelola pemesanan kantin dengan tiga list:
